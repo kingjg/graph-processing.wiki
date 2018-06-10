@@ -10,11 +10,11 @@
 
 三个数组存储稀疏矩阵，存储顺序按照从左到右，从上到下的顺序
 
-1. column indices：元素的列号
+    # （1）column indices：元素的列号
 
-2. values：元素的值
+    # （2）values：元素的值
 
-3. row offsets：每行第一个元素在values中的偏移
+    # （3） row offsets：每行第一个元素在values中的偏移
 
 ## 4.Compressed Sparse Column Format(CSC):
 
