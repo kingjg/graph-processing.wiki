@@ -1,4 +1,4 @@
-1.Coordinate Format(COO)：
+## 1.Coordinate Format(COO)：
 
 起点、终点、值的三元组
 
