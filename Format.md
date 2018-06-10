@@ -35,6 +35,3 @@ COO与ELL的结合，例如ELL存时一行特别多，将多出的部分用COO�
     （3）pointerB：压缩矩阵中每行的非零块起始位置
     （4）pointerE：压缩矩阵中每行的非零块终止位置
 
-### 8.Skyline Storage Format(SKS):
-
-用于存储三角，适合于稀疏矩阵的Cholesky分解或LU分解，用于解线性方程组
